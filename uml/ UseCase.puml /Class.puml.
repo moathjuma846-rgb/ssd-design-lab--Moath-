@@ -1,0 +1,8 @@
+@startuml
+left to right direction
+actor moath
+rectangle "Course Registration System" {
+  usecase "Register Course" as UC1
+}
+moath --> UC1
+@enduml
